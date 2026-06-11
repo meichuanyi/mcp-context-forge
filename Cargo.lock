@@ -289,7 +289,7 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
 name = "benchmark-server"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "anyhow",
  "axum",
@@ -543,7 +543,7 @@ checksum = "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c"
 
 [[package]]
 name = "contextforge_a2a_runtime"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "aes-gcm",
  "async-trait",
@@ -572,7 +572,7 @@ dependencies = [
 
 [[package]]
 name = "contextforge_mcp_runtime"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "async-stream",
  "axum",
@@ -1759,7 +1759,7 @@ dependencies = [
 
 [[package]]
 name = "mcp_stdio_wrapper"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "actson",
  "arc-swap",
@@ -2730,7 +2730,7 @@ checksum = "dc897dd8d9e8bd1ed8cdad82b5966c3e0ecae09fb1907d58efaa013543185d0a"
 
 [[package]]
 name = "request_logging_masking_native_extension"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "pyo3",
  "pyo3-stub-gen",
