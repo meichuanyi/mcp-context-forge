@@ -93,7 +93,6 @@ check "/app dotfiles permissions 0740 or less (RHEL-09-232045)" \
     "find /app -maxdepth 1 -name '.*' -type f -perm /037 -printf '%f\n' | sort | tr '\n' ',' | sed 's/,$//'" \
     ""
 
-<<<<<<< Updated upstream
 # Regression guard for WO issue #68373: "ModuleNotFoundError: No module named
 # 'gunicorn'" at pod startup has surfaced from two independent FIPS-block root
 # causes — (1) /app losing GID-0 access at 0750 (fixed by the group-ownership
@@ -104,12 +103,6 @@ check "/app dotfiles permissions 0740 or less (RHEL-09-232045)" \
 # instead of in a customer pod.
 check "runtime python3 can import gunicorn from the venv (regression: #68373)" \
     "python3 -c 'import gunicorn; print(\"GUNICORN_OK\")'" \
-=======
-# Regression test for issue #68373: verify gunicorn can be imported from venv
-# This ensures the venv is properly configured and accessible at runtime
-check "runtime python3 can import gunicorn from the venv (regression: #68373)" \
-    "/app/.venv/bin/python3 -c 'import gunicorn; print(\"GUNICORN_OK\")'" \
->>>>>>> Stashed changes
     "GUNICORN_OK"
 
 echo ""

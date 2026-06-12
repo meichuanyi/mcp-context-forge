@@ -62,10 +62,10 @@ include .snyk
 # Runtime data that lives *inside* the package at import time
 recursive-include mcpgateway/templates *.html
 recursive-include mcpgateway/static *.css *.js *.gif *.png *.svg
+recursive-include mcpgateway/admin_ui *.js
 exclude mcpgateway/static/iframe-test-harness.html
 
 recursive-exclude mcpgateway/static/.vite *
-recursive-include mcpgateway/admin_ui *.js *.css *.html *.json
 recursive-include mcpgateway *.pyi py.typed
 recursive-include mcpgateway *.ico
 recursive-include mcpgateway *.json
